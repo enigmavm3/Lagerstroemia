@@ -259,6 +259,12 @@ body { margin: 0; background: var(--gw-lq-950); }
 .gw-btn--wide { width: min(100%, 360px); }
 .gw-sec__micro { margin-top: 14px; font-size: var(--gw-fs-small); color: var(--gw-ink-faint); letter-spacing: .04em; }
 .gw-sec .gw-sec__micro { margin-top: 18px; }  
+
+.line-qr { display: none; margin: 28px auto 0; text-align: center; }
+.line-qr__card { display: inline-block; overflow: hidden; border-radius: var(--gw-r-md); box-shadow: 0 0 0 1px var(--gw-au-700); line-height: 0; }  
+.line-qr img { display: block; width: 132px; height: 132px; }
+.line-qr figcaption { margin-top: 10px; font-size: var(--gw-fs-small); color: var(--gw-ink-dim); letter-spacing: .04em; }
+@media (min-width: 900px) { .line-qr { display: block; } }
 @media (min-width: 720px) {
   .gw-hero .gw-lead { margin: 16px 0 24px; }
   .gw-hero .gw-micro, .gw-sec .gw-sec__micro { margin-top: 22px; }

@@ -203,6 +203,12 @@ main dd { margin: 0; color: var(--gw-ink); overflow-wrap: anywhere; }
 }
 .button:hover { color: var(--gw-ink-on-gold); filter: brightness(1.06); }
 .button:active { transform: translateY(1px); }
+/* 加 LINE 的 QR：只給寬螢幕（電腦）掃；手機直接按上方金鈕。QR 本身黑白，放在白底小卡上，深淺底色都掃得到。 */
+.line-qr { display: none; margin: 24px 4px 0; }
+.line-qr__card { display: inline-block; overflow: hidden; border-radius: var(--gw-r-md); box-shadow: 0 0 0 1px var(--gw-au-700); line-height: 0; }  /* 白底與靜區由 SVG 本身提供 */
+.line-qr img { display: block; width: 132px; height: 132px; }
+.line-qr figcaption { margin-top: 10px; font-size: var(--gw-fs-small); color: var(--gw-ink-dim); letter-spacing: .04em; }
+@media (min-width: 900px) { .line-qr { display: block; } }
 
 /* ==========================================================================
    6. 頁尾＝LIFF .gw-foot：置中、12–13px、最淡字色；上方暗金線
